@@ -1,0 +1,43 @@
+:root{
+  --c1: #BFECFF; /* اولویت 1 */
+  --c2: #CDC1FF; /* اولویت 2 */
+  --c3: #FFF6E3; /* اولویت 3 */
+  --c4: #FFCCEA; /* اولویت 4 */
+  --text: #21313a;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family: "Segoe UI", Tahoma, sans-serif;background:linear-gradient(180deg,var(--c3),#ffffff);color:var(--text)}
+.container{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px}
+
+.player-card{
+  width:100%;max-width:420px;background:linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.95));
+  border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,0.08);padding:20px;
+  border: 3px solid var(--c1);
+}
+
+.top-text{
+  text-align:center;padding:10px;margin-bottom:12px;border-radius:10px;
+  background: linear-gradient(90deg,var(--c1),var(--c2)); color: #07202a; font-weight:600;
+}
+
+.cover-wrap{display:flex;justify-content:center;margin-bottom:12px}
+.cover-wrap img{width:90%;max-width:300px;border-radius:10px;border:4px solid var(--c2);box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+
+.meta{text-align:center;margin-bottom:10px}
+.meta h1{font-size:20px;margin:0;color:#07202a}
+
+.controls{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:8px}
+.controls button, .controls a{
+  background:var(--c2);border:none;padding:10px 14px;border-radius:10px;font-size:16px;cursor:pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06); text-decoration:none; color: #07202a;
+}
+.controls button:active{transform:translateY(1px)}
+
+
+.progress-wrap{margin-top:12px; width: l-t;}
+#seek{width:100%;-webkit-appearance:none;height:8px;border-radius:6px;background:linear-gradient(90deg,var(--c1),var(--c4))}
+#seek::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:var(--c2);box-shadow:0 2px 6px rgba(0,0,0,0.2);cursor:pointer}
+.time{display:flex;justify-content:space-between;font-size:13px;margin-top:6px;color:#234}
+
+.autoplay-notice{margin-top:10px;text-align:center;padding:8px;border-radius:8px;background:linear-gradient(90deg,var(--c4),var(--c3));color:#07202a;font-weight:600}
